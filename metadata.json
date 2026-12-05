@@ -1,0 +1,8 @@
+{
+  "name": "SCAMNEXUS AI – Intelligent Fraud Investigation Platform",
+  "description": "Multi-evidence fraud investigation workspace with specialist AI analysis modules, entity correlation, and explainable risk scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
